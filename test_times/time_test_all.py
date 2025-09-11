@@ -1,7 +1,6 @@
 #!/usr/bin/env python
 
 # Python modules
-from __future__ import division, print_function
 import sys
 import xml.etree.cElementTree as ElementTree
 import cProfile
